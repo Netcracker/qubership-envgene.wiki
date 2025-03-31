@@ -7,7 +7,7 @@ On the video you can see:
 
 Please watch it and provide your feedback.
 
-Points of contacts are Eugene Popov or Andrei Rudchenko
+Points of contacts are Evgenii Popov or Andrei Rudchenko
 
 https://github.com/user-attachments/assets/92936c84-6411-4ca0-b146-d5ade2c0eec1
 
